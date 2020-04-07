@@ -19,18 +19,20 @@ Goals:
 - Complete rest of mission objectives at station and summon LAME back to configure craft for Kerbin return;
 - Return to Kerbin.
 
-Return to Duna while was planned by refitted SMM type 1 was actually tasked to new SMM type 3 Vita Vibius in light of bigger cargo payload and more versatile engines out of the box. It was expected to be 2 part launch with some orbital construction of engine section.
+SMM type 3 Vita Vibius has bigger cargo payload and more versatile engines out of the box. Return to Duna while was planned by refitted SMM type 1 was instead tasked to new SMM type 3 Vita Vibius. This mission was expected to be 2 part launch with some orbital construction of engine section.
 
 ![_Clean booster separation_](https://imgur.com/ATQDl1j)
 ![](https://imgur.com/ATQDl1j)
 
-However, problems started right after the start. Vita Vibius reached LKO as planned, but the ground team flagged support package for engine adaptor as inadequate and useless. It was originally planned to use 3 NEC type 2 as means of propulsion. Also KSA miscalculated Minmus burn delta V, witch put complexity of refuel operation further making it potentially double landing. While mission was on the verge of returning back home KSA came up with an idea.
+However, problems started right after the start. Vita Vibius reached LKO as planned, but the ground team flagged support package for engine adapter as inadequate and useless. It was originally planned to use 3 NEC type 2 as means of propulsion. Also KSA miscalculated Minmus burn delta V, witch put complexity of refuel operation further making it potentially double landing. While mission was on the verge of returning back home KSA came up with an idea.
 
-It was decided to send prototype of NEC type 3. While it was never tested and obviously lacked manoeuvring capabilities of predecessors it was up to the task. And after some problems with docking and using more monopropellant as expected SMM got so much needed extra fuel and installed NEC type 3 at LKO.
+![](https://imgur.com/riir9dI)
+
+It was decided to send prototype of NEC type 3. While it was never tested and obviously lacked maneuvering capabilities of predecessors it was up to the task. And after some problems with docking and using more monopropellant as expected SMM got so much needed extra fuel and installed NEC type 3 at LKO.
 
 Minmus burn was made as expected, but for some reason pilot made an error and put SMM at inverse orbit. While it is not really major issue, it definitely have cost of some extra delta V spent.
 
-At Minmus orbit further problems have arisen. After LAME separation Vita Vibius was unable to dock to NEC, since it was never tested and radiators were blocking so much needed docking port clearance. While not a major issue, it would result in a lot of extra manoeuvring both at Minmus and Duna. KSA ordered mission to proceed and sent some support calculations and proposals on how to approach now more complex mission profile.
+At Minmus orbit further problems have arisen. After LAME separation Vita Vibius was unable to dock to NEC, since it was never tested and radiators were blocking so much needed docking port clearance. While not a major issue, it would result in a lot of extra maneuvering both at Minmus and Duna. KSA ordered mission to proceed and sent some support calculations and proposals on how to approach now more complex mission profile.
 
 During Minmus fuel refinement LAME once again have felt short on cooling of its systems. This have made Minmus pit stop even longer than planned initially. Quite good that whole mission had large headroom before Duna transfer window and can use Maris Station as an extra habitation during mission!
 
