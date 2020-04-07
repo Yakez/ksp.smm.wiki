@@ -41,9 +41,29 @@ It was decided to send prototype of NEC type 3. While it was never tested and ob
 
 _Picture 4. Vita Vibius fully assembled for Minmus burn._
 
+![](https://i.imgur.com/wQJfq4j.png)
+
+_Picture 5. NEC type 3 at full power for the first time._
+
 Minmus burn was made as expected, but for some reason pilot made an error and put SMM at inverse orbit. While it is not really major issue, it definitely have cost of some extra delta V spent.
 
+![](https://i.imgur.com/F9x5XKl.png)
+
+_Picture 6. Vita Vibius at Low Minmus Orbit._
+
 At Minmus orbit further problems have arisen. After LAME separation Vita Vibius was unable to dock to NEC, since it was never tested and radiators were blocking so much needed docking port clearance. While not a major issue, it would result in a lot of extra maneuvering both at Minmus and Duna. KSA ordered mission to proceed and sent some support calculations and proposals on how to approach now more complex mission profile.
+
+![](https://i.imgur.com/MXaX68t.png)
+
+_Picture 7. Vita Vibius separates from LAME and NEC._
+
+![](https://i.imgur.com/FITlTpN.png)
+
+_Picture 8. Vita Vibius was unable to dock with NEC._
+
+![](https://i.imgur.com/b1Y95QF.png)
+
+_Picture 9. LAME landing at Minmus for a pit stop._
 
 During Minmus fuel refinement LAME once again have felt short on cooling of its systems. This have made Minmus pit stop even longer than planned initially. Quite good that whole mission had large headroom before Duna transfer window and can use Maris Station as an extra habitation during mission!
 
