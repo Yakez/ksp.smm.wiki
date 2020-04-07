@@ -21,6 +21,8 @@ Goals:
 
 Return to Duna while was planned by refitted SMM type 1 was actually tasked to new SMM type 3 Vita Vibius in light of bigger cargo payload and more versatile engines out of the box. It was expected to be 2 part launch with some orbital construction of engine section.
 
+![Clean booster separation](https://imgur.com/ATQDl1j)
+
 However, problems started right after the start. Vita Vibius reached LKO as planned, but the ground team flagged support package for engine adaptor as inadequate and useless. It was originally planned to use 3 NEC type 2 as means of propulsion. Also KSA miscalculated Minmus burn delta V, witch put complexity of refuel operation further making it potentially double landing. While mission was on the verge of returning back home KSA came up with an idea.
 
 It was decided to send prototype of NEC type 3. While it was never tested and obviously lacked manoeuvring capabilities of predecessors it was up to the task. And after some problems with docking and using more monopropellant as expected SMM got so much needed extra fuel and installed NEC type 3 at LKO.
