@@ -31,15 +31,15 @@ SMM type 3 Vita Vibius has bigger cargo payload and more versatile engines out o
 
 ![](https://i.imgur.com/ATQDl1j.png)
 
-_Picture 1. Side booster separation. LAME is carried under/parallel to SMM._
+_Picture 1. Separation of side boosters. LAME is carried upside down parallel to SMM (under)._
 
 ![](https://i.imgur.com/yi5iiwV.png)
 
-_Picture 2. Main boosters separation. One big booster configuration is abandoned for more cheaper mass production of double boosters and easier payload balance._
+_Picture 2. Separation of main boosters. One big booster configuration is abandoned for more cheaper mass production of double boosters and easier payload balance._
 
 ![](https://i.imgur.com/FOMRnFr.png)
 
-_Picture 3. LAME and SMM configured._
+_Picture 3. LAME and SMM configured. NEC type 2 was installed as initial part of planned support package with 2 additional NEC type 2._
 
 However, problems started right after the start. Vita Vibius reached LKO as planned, but the ground team flagged support package for engine adapter as inadequate and useless. It was originally planned to use 3 NEC type 2 as means of propulsion. Also KSA miscalculated Minmus burn delta V, witch put complexity of refuel operation further making it potentially double landing. While mission was on the verge of returning back home KSA came up with an idea.
 
