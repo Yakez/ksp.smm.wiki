@@ -19,6 +19,8 @@ Goals:
 - Complete rest of mission objectives at station and summon LAME back to configure craft for Kerbin return;
 - Return to Kerbin.
 
+![](https://i.imgur.com/nyPYWun.png?1)
+
 SMM type 3 Vita Vibius has bigger cargo payload and more versatile engines out of the box. Return to Duna while was planned by refitted SMM type 1 was instead tasked to new SMM type 3 Vita Vibius. This mission was expected to be 2 part launch with some orbital construction of engine section.
 
 ![_Clean booster separation_](https://imgur.com/ATQDl1j)
