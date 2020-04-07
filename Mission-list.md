@@ -1,7 +1,6 @@
 SMM mission list and links:
 
 Total number of named missions up to date - 25.
-Total number of performed missions - 36.
 
 
 SMM01 type 1 "Maximia Maro":
