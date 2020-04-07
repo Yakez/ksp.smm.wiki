@@ -4,6 +4,14 @@ Crew: 5.
 
 Commander: Bill Kerman.
 
+Cargo bay payload:
+
+- Maris Station OEM (Observation Expansion Module);
+
+- Tacita Roaming Base;
+
+- VTOL engine cluster with extra fuel;
+
 Goals:
 
 - Assemble Duna transfer craft at LKO in 2 launches;
