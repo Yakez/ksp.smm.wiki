@@ -31,11 +31,11 @@ SMM type 3 Vita Vibius has bigger cargo payload and more versatile engines out o
 
 ![](https://i.imgur.com/ATQDl1j.png)
 
-_Picture 1. Side booster separation._
+_Picture 1. Side booster separation. LAME is carried under/parallel to SMM._
 
 ![](https://i.imgur.com/yi5iiwV.png)
 
-_Picture 2. Main boosters separation._
+_Picture 2. Main boosters separation. One big booster configuration is abandoned for more cheaper mass production of double boosters and easier payload balance._
 
 ![](https://i.imgur.com/FOMRnFr.png)
 
