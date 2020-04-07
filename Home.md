@@ -1,6 +1,6 @@
 Welcome to Starplane Maximia Maro exhibit. Here you would find detailed analysis for SMM program, Launch System, auxiliary systems, payloads and mission reports.
 
-This wiki is created as method of sorting my KSP gameplay related to [Shuttle Challenge ](https://forum.kerbalspaceprogram.com/index.php?/topic/192858-shuttle-challenge-v6-the-sts-thread-stock-and-mod-friendly/&tab=comments#comment-3767269). This are means to ease my nostalgia in the future and tools to improve usability for people on the internet who find this stuff interesting.
+This wiki is created as method of sorting my KSP gameplay related to [Shuttle Challenge ](https://forum.kerbalspaceprogram.com/index.php?/topic/192858-shuttle-challenge-v6-the-sts-thread-stock-and-mod-friendly/&tab=comments#comment-3767269). This are means to ease my nostalgia in the future and tools to improve usability for random people (hello there).
 
 ![](https://i.imgur.com/j3WHTGH.png)
 
