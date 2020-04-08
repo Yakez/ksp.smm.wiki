@@ -1,4 +1,4 @@
-Full report 178 screenshot gallery at imgur. Some images travel around and can be out of order: [178 images!](https://imgur.com/a/c4lTayC)
+Full unlabeled report is 178 screenshot gallery at imgur. Some images travel around and can be out of order: [178 screenshots here](https://imgur.com/a/c4lTayC)
 
 **Mission:** Vita Vibius III.
 
