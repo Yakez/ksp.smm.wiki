@@ -1,10 +1,10 @@
-Mission: Vita Vibius III.
+**Mission:** Vita Vibius III.
 
-Crew: 5.
+**Crew:** 5.
 
-Commander: Bill Kerman.
+**Commander:** Bill Kerman.
 
-Cargo bay payload:
+**Cargo bay payload:**
 
 - Maris Station OEM (Observation Expansion Module);
 
@@ -12,7 +12,7 @@ Cargo bay payload:
 
 - VTOL engine cluster with extra fuel;
 
-Goals:
+**Goals:**
 
 - Assemble Duna transfer craft at LKO in 2 launches;
 - Fill up tanks at Minmus;
@@ -213,7 +213,7 @@ _Picture 38. LAME have performed shrimp maneuver and now clear to reach orbit._
 
 _Picture 39. LAME reaching stable Ike orbit._
 
-After relaxation on Maris Station SMM have started landing procedures. One crew member stayed at Maris Station for orbital coordination and communications.
+After relaxation on Maris Station SMM had started landing procedures. One crew member stayed at Maris Station for orbital coordination and communications.
 
 ![](https://i.imgur.com/gdPFHXo.png "For a bigger resolution - Right click + Open image in new tab.")
 
@@ -225,15 +225,15 @@ _Picture 41. Vita Vibius gliding on Duna thin atmospheric cushion._
 
 ![](https://i.imgur.com/vBrDeAn.png "For a bigger resolution - Right click + Open image in new tab.")
 
-_Picture 42. Drogue parachutes is released at 10 km._
+_Picture 42. Double drogue parachute is released at 10 km._
 
 ![](https://i.imgur.com/AgXyRGx.png "For a bigger resolution - Right click + Open image in new tab.")
 
-_Picture 43. 8 main parachutes is released._
+_Picture 43. 8 main parachutes are released._
 
 ![](https://i.imgur.com/lV78Nz7.png "For a bigger resolution - Right click + Open image in new tab.")
 
-_Picture 44. Successful parachute deployment._
+_Picture 44. Successful parachute and landing gear deployment._
 
 ![](https://i.imgur.com/j36Ghh6.png "For a bigger resolution - Right click + Open image in new tab.")
 
@@ -242,3 +242,25 @@ _Picture 45. Engaging 4 Aerospike engines in VTOL cluster to bleed off last 50 m
 ![](https://i.imgur.com/Cqt1qdO.png "For a bigger resolution - Right click + Open image in new tab.")
 
 _Picture 46. First crewed touch down on Duna!_
+
+After all the landing checks it was time to release Tacita Roaming Base. Vita Vibius lowered onto cargo bay doors and deployed base. VTOL engines were fired and SMM gracefully hopped to the side away from the base. Tacita Roaming Base docked to Vita Vibius and 3 crew members with all the supplies transferred for the expedition.
+
+![](https://i.imgur.com/loh9yB2.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 47. Payload released._
+
+![](https://i.imgur.com/5FNybW4.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 48. Starting hop procedure._
+
+![](https://i.imgur.com/3Jleq8r.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 49. landing back._
+
+![](https://i.imgur.com/ps6Ba9i.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 50. Docking base to SMM._
+
+![](https://i.imgur.com/DahfDE3.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 51. Tacita Roaming base lifted on pistons and docked to Vita Vibius._
