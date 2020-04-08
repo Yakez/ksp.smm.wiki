@@ -1,3 +1,5 @@
+Full report 178 screenshot gallery at imgur. Some images travel around and can be out of order: [178 images!](https://imgur.com/a/c4lTayC)
+
 **Mission:** Vita Vibius III.
 
 **Crew:** 5.
@@ -243,19 +245,19 @@ _Picture 45. Engaging 4 Aerospike engines in VTOL cluster to bleed off last 50 m
 
 _Picture 46. First crewed touch down on Duna!_
 
-After all the landing checks it was time to release Tacita Roaming Base. Vita Vibius lowered onto cargo bay doors and deployed base. VTOL engines were fired and SMM gracefully hopped to the side away from the base. Tacita Roaming Base docked to Vita Vibius and 3 crew members with all the supplies transferred for the expedition.
+After all landing checks it was time to release Tacita Roaming Base. Vita Vibius was lowered onto cargo bay doors to release payload. VTOL engines were fired and SMM gracefully hopped to the side away from the base. Tacita Roaming Base docked to Vita Vibius and 3 crew members with all the supplies transferred for the expedition.
 
 ![](https://i.imgur.com/loh9yB2.png "For a bigger resolution - Right click + Open image in new tab.")
 
-_Picture 47. Payload released._
+_Picture 47. Payload is released._
 
 ![](https://i.imgur.com/5FNybW4.png "For a bigger resolution - Right click + Open image in new tab.")
 
-_Picture 48. Starting hop procedure._
+_Picture 48. Initiating hop procedure._
 
 ![](https://i.imgur.com/3Jleq8r.png "For a bigger resolution - Right click + Open image in new tab.")
 
-_Picture 49. landing back._
+_Picture 49. Landing SMM back._
 
 ![](https://i.imgur.com/ps6Ba9i.png "For a bigger resolution - Right click + Open image in new tab.")
 
@@ -263,4 +265,56 @@ _Picture 50. Docking base to SMM._
 
 ![](https://i.imgur.com/DahfDE3.png "For a bigger resolution - Right click + Open image in new tab.")
 
-_Picture 51. Tacita Roaming base lifted on pistons and docked to Vita Vibius._
+_Picture 51. Tacita Roaming is base lifted on pistons and is docked to Vita Vibius._
+
+Next step was to perform expedition on Duna. This time it was driving around rather boring flats and gathering information on Duna soils. Pilot stayed at Vita Vibius to keep the engines warm.
+
+![](https://i.imgur.com/722ZtNE.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 52. Tacita Roaming Base Leaving for the expedition._
+
+![](https://i.imgur.com/O6hms5y.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 53. Driving in red Dunes._
+
+![](https://i.imgur.com/Pgcl8X4.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 54. EVA relaxation time._
+
+![](https://i.imgur.com/AvP37Cz.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 52. Totally scientific research!_
+
+![](https://i.imgur.com/twx9TxI.png?1 "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 53. Scientific examination of Duna sunset atmosphere composition._
+
+![](https://i.imgur.com/fZSPVL3.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 54. Psychological research during "Duna monster that ate kerbalnauts" story time._
+
+![](https://i.imgur.com/f77ll7c.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 55. On the way back to Vita Vibius._
+
+After rather extensive expedition it was time to leave everything unnecessary on Duna and head back to Maris station. Samples were trasfered through docking port on board, engines fired and Vita Vibius went to the Duna skies.
+
+![](https://i.imgur.com/3sMF24Z.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 56. Ready for the lift off._
+
+![](https://i.imgur.com/bYNkqZi.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 57. 6 CR-7 and 4 T-1 at work._
+
+![](https://i.imgur.com/hkASSVj.png?1 "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 58. Totally natural separation of VTOL engine stage during barrel roll._
+
+![](https://i.imgur.com/qlkdPaL.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 59. Stabilizing vessel._
+
+![](https://i.imgur.com/dS39KoG.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 60. SMM Reaching orbital speeds._
