@@ -1,9 +1,9 @@
-SMM - Starplane Maximia Maro
+SMM - Starplane Maximia Maro.
 
-NEC - Nerv Engine Cluster
+NEC - Nerv Engine Cluster or Nuclear Engine Cluster.
 
-LAME - Logistics & Assistance Modular Essentials
+LAME - Logistics & Assistance Modular Essentials.
 
-FMCS - Fuel Management and Conservation System
+FMCS - Fuel Management & Conservation System.
 
-KSA - Kerbal Space Agency
+KSA - Kerbal Space Agency.
