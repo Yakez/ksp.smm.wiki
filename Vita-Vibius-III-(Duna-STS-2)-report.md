@@ -297,7 +297,7 @@ _Picture 54. Psychological research during "Duna monster that ate kerbalnauts" s
 
 _Picture 55. On the way back to Vita Vibius._
 
-After rather extensive expedition it was time to leave everything unnecessary on Duna and head back to Maris station. Samples were trasfered through docking port on board, engines fired and Vita Vibius went to the Duna skies.
+After rather extensive expedition it was time to leave everything unnecessary on Duna and head back to Maris Station. Samples were transferred through the docking port on board, engines fired and Vita Vibius went to the Duna skies.
 
 ![](https://i.imgur.com/3sMF24Z.png "For a bigger resolution - Right click + Open image in new tab.")
 
@@ -309,12 +309,104 @@ _Picture 57. 6 CR-7 and 4 T-1 at work._
 
 ![](https://i.imgur.com/hkASSVj.png?1 "For a bigger resolution - Right click + Open image in new tab.")
 
-_Picture 58. Totally natural separation of VTOL engine stage during barrel roll._
+_Picture 58. Totally natural ejection of VTOL engine stage from cargo bay._
 
 ![](https://i.imgur.com/qlkdPaL.png "For a bigger resolution - Right click + Open image in new tab.")
 
-_Picture 59. Stabilizing vessel._
+_Picture 59. Stabilizing._
 
 ![](https://i.imgur.com/dS39KoG.png "For a bigger resolution - Right click + Open image in new tab.")
 
-_Picture 60. SMM Reaching orbital speeds._
+_Picture 60. SMM Reaching orbital speeds [Orbital insertion burn](https://i.imgur.com/s5IBIOb.png)._
+
+![](https://i.imgur.com/2dQK6l6.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 61. Docking to Maris Station._
+
+Vita Vibius has reached Maris Station with no issues. After arriving at Maris Station and performing extensive research in Station Lab it was time to summon LAME back from Ike orbit.
+
+![](https://i.imgur.com/HsEZHLL.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 62. Plotting LAME aero-break from Ike._
+
+![](https://i.imgur.com/iICYbuX.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 63. Burn._
+
+![](https://i.imgur.com/Nut57d9.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 64. Break._
+
+![](https://i.imgur.com/mqyzFxo.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 65. Flip._
+
+![](https://i.imgur.com/dBeOLwn.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 66. Dock._
+
+After LAME was at Maris Station crew examined condition of module and stitched it with EVA struts for more secure burns. After that Vita Vibius has started its journey to Kerbin.
+
+![](https://i.imgur.com/kx54qHm.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 67. Pre-flight checks and examination._
+
+![](https://i.imgur.com/a0IMGEV.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 68. Calculating return Burn._
+
+![](https://i.imgur.com/i0bxKq7.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 69. Leaving Maris Station from 69 km Duna orbit._
+
+![](https://i.imgur.com/BmYTrfJ.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 70. Kerbin return burn._
+
+Vita Vibius was set for return and arrived at Kerbin as planned. After that some issues were encountered. Polar orbit insertion proved to be far too aggressive and with poor fuel balance management flipped SMM during aero-break. When LAME started rapid disassembly pilot opted for spin stabilization and cooling, but was only successful after atmosphere cut clean LAME with rear docking port and nose cone airlock/docking port of SMM.
+
+![](https://i.imgur.com/WCAKzvR.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 71. Reaching Kerbin._
+
+![](https://i.imgur.com/OTwJF70.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 72. Totally planned rapid disassembly/disposal of LAME during Kerbin aero-break._
+
+![](https://i.imgur.com/dmvZphx.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 73. Combating that stuff that Kerbals usually inhale._
+
+![](https://i.imgur.com/kc8jyyh.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 74. Orbit looks fine, tho._
+
+![](https://i.imgur.com/jut6VkS.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 75. Rear docking port is examined and approved as "new lightweight version for docking training simulator"._
+
+![](https://i.imgur.com/c7sXqRe.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 76. Lightweight version of Vita Vibius over Kerbin North Pole._
+
+After EVA assessment crew was green lighted from KSA to proceed with landing on Kerbin. After performing several less aggressive landing aero-breaks Vita Vibius plummeted into Kerbin atmosphere. Piloting any SMM vessel without nose cone was always a challenge and SMM type 3 is heavier to handle. Stabilization was made rather low over Kerbin sea level. And crippled craft transferred on turtle sub-sonic speeds to land at KSC.
+
+![](https://i.imgur.com/wuxwJAi.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 77. Final decent of VVIII mission._
+
+![](https://i.imgur.com/NRgaP1y.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 78. Stabilization._
+
+![](https://i.imgur.com/LtKNY40.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 79. Arriving at KSC._
+
+![](https://i.imgur.com/gZygfXj.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 80. Landing at KSC._
+
+![](https://i.imgur.com/eI3wKMn.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 80. Graceful hockey stop of Vita Vibius._
