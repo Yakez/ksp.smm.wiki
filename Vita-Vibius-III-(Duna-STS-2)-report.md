@@ -29,128 +29,140 @@ Goals:
 
 SMM type 3 Vita Vibius has bigger cargo payload and more versatile engines out of the box. Return to Duna while was planned by refitted SMM type 1 was instead tasked to new SMM type 3 Vita Vibius. This mission was expected to be 2 part launch with some orbital construction of engine section.
 
-![](https://i.imgur.com/qhXlyAi.png)
+![](https://i.imgur.com/qhXlyAi.png "For a bigger resolution - Right click + Open image in new tab.")
 
 _Picture 1. Next generation of Heavy Launch System in action._
 
-![](https://i.imgur.com/ATQDl1j.png)
+![](https://i.imgur.com/ATQDl1j.png "For a bigger resolution - Right click + Open image in new tab.")
 
 _Picture 2. Separation of side boosters. LAME is carried upside down parallel to SMM (under)._
 
-![](https://i.imgur.com/yi5iiwV.png)
+![](https://i.imgur.com/yi5iiwV.png "For a bigger resolution - Right click + Open image in new tab.")
 
 _Picture 3. Separation of main boosters. One big booster configuration is abandoned for more cheaper mass production of double boosters and easier payload balance._
 
-![](https://i.imgur.com/FOMRnFr.png)
+![](https://i.imgur.com/FOMRnFr.png "For a bigger resolution - Right click + Open image in new tab.")
 
 _Picture 4. LAME and SMM configured. NEC type 2 was installed as initial part of planned support package with 2 additional NEC type 2._
 
 However, problems started right after the start. Vita Vibius reached LKO as planned, but the ground team flagged support package for engine adapter as inadequate and useless. It was originally planned to use 3 NEC type 2 as means of propulsion. Also KSA miscalculated Minmus burn delta V, witch put complexity of refuel operation further making it potentially double landing. But KSA has came up with an idea to proceed with mission.
 
-![](https://i.imgur.com/3ljHuT5.png)
+![](https://i.imgur.com/3ljHuT5.png "For a bigger resolution - Right click + Open image in new tab.")
 
 _Picture 5. Support package launched._
 
-![](https://i.imgur.com/6s4vAhH.png)
+![](https://i.imgur.com/6s4vAhH.png "For a bigger resolution - Right click + Open image in new tab.")
 
 _Picture 6. Support package with NEC type 3._
 
 It was decided to send prototype of NEC type 3. While it was never tested and obviously lacked maneuvering capabilities of predecessors it was up to the task. And after some problems with docking and using more monopropellant as expected SMM got so much needed extra fuel and installed NEC type 3 at LKO.
 
-![](https://i.imgur.com/buANB4V.png)
+![](https://i.imgur.com/buANB4V.png "For a bigger resolution - Right click + Open image in new tab.")
 
 _Picture 7. Vita Vibius fully assembled for Minmus burn._
 
-![](https://i.imgur.com/wQJfq4j.png)
+![](https://i.imgur.com/wQJfq4j.png "For a bigger resolution - Right click + Open image in new tab.")
 
 _Picture 8. NEC type 3 at full power for the first time._
 
 Minmus burn was made as expected, but for some reason pilot made an error and put SMM at inverse orbit. While it is not really major issue, it definitely have cost of some extra delta V spent.
 
-![](https://i.imgur.com/F9x5XKl.png)
+![](https://i.imgur.com/F9x5XKl.png "For a bigger resolution - Right click + Open image in new tab.")
 
 _Picture 9. Vita Vibius at Low Minmus Orbit._
 
 Further problems have arisen at Minmus orbit. After LAME separation Vita Vibius was unable to dock to NEC. It was never tested and radiators were blocking so much needed docking port clearance. While not a major issue, it would result in a lot of extra maneuvering both at Minmus and Duna. KSA ordered mission to proceed and sent some support calculations and proposals on how to approach now more complex mission profile.
 
-![](https://i.imgur.com/MXaX68t.png)
+![](https://i.imgur.com/MXaX68t.png "For a bigger resolution - Right click + Open image in new tab.")
 
 _Picture 10. Vita Vibius separates from LAME and NEC._
 
-![](https://i.imgur.com/FITlTpN.png)
+![](https://i.imgur.com/FITlTpN.png "For a bigger resolution - Right click + Open image in new tab.")
 
 _Picture 11. Vita Vibius is unable to dock back with NEC as planned._
 
-![](https://i.imgur.com/b1Y95QF.png)
+![](https://i.imgur.com/b1Y95QF.png "For a bigger resolution - Right click + Open image in new tab.")
 
 _Picture 12. LAME is landing on Minmus under pover of 6 RV-1 "Cub" engines._
 
 During Minmus fuel refinement LAME once again have felt short on cooling of its systems. This have made Minmus pit stop even longer than planned initially. Quite good that whole mission had large headroom before Duna transfer window and can use Maris Station OEM as an extra habitation during this mission!
 
-![](https://i.imgur.com/dLOGeLb.png)
+![](https://i.imgur.com/dLOGeLb.png "For a bigger resolution - Right click + Open image in new tab.")
 
 _Picture 13. Mint dust generator._
 
 One of propositions from the ground was to land SMM at Auxilium base, then dock and refuel SMM with mobile refinery, then lift refinery with SMM, launch LAME, dock all 3 components and land LAME with all the cooling on the mobile refinery... Plan was completely opposed by the crew and commander of mission due to unnecessary risks and complexity.
 
-![](https://i.imgur.com/qHEe1Xq.png)
+![](https://i.imgur.com/qHEe1Xq.png "For a bigger resolution - Right click + Open image in new tab.")
 
 _Picture 14. LAME returning back to SMM with full tanks._
 
-![](https://i.imgur.com/PCxivN2.png)
+![](https://i.imgur.com/PCxivN2.png "For a bigger resolution - Right click + Open image in new tab.")
 
 _Picture 15. Rendezvous planning with SMM._
 
-![](https://i.imgur.com/JmcEuJ4.png)
+![](https://i.imgur.com/JmcEuJ4.png "For a bigger resolution - Right click + Open image in new tab.")
 
 _Picture 16. Lame picking up NEC on the way to SMM_
 
 And later after analysis of new KSA plans Bob have found a fatal flaw. With an issue of recessed docking port on NEC it would be impossible to land LAME on Ike for refuel operation... But as a contingency plan Vita Vibius had some spare EVA tools to fix an issue like that. So mission engineer has made spacewalk to detach radiators with solar panels from NEC. Engineer was tacked if possible to attach now extra radiators back to LAME.
 
-![](https://i.imgur.com/3LD3dyw.png)
+![](https://i.imgur.com/3LD3dyw.png "For a bigger resolution - Right click + Open image in new tab.")
 
 _Picture 17. Attaching radiators from NEC to LAME with EVA tools._
 
-![](https://i.imgur.com/jkjm71P.png)
+![](https://i.imgur.com/jkjm71P.png "For a bigger resolution - Right click + Open image in new tab.")
 
 _Picture 18. One radiator is sacrificed to space deities._
 
 3 out of 4 radiators were successfully retrieved and reattached to LAME. Last one was lost to space. Also while at that task engineer performed original backup plan and used EVA struts to strengthen NEC coupling for Duna transfer burn. One of EVA struts was also lost.  
 
-![](https://i.imgur.com/SvFg0Qh.png)
+![](https://i.imgur.com/SvFg0Qh.png "For a bigger resolution - Right click + Open image in new tab.")
 
 _Picture 19. Using EVA struts to enhance joint._
  
-![](https://i.imgur.com/LBglTRw.png)
+![](https://i.imgur.com/LBglTRw.png "For a bigger resolution - Right click + Open image in new tab.")
 
 _Picture 20. Duna Burn._
 
-![](https://i.imgur.com/oeDWNBT.png)
+![](https://i.imgur.com/oeDWNBT.png "For a bigger resolution - Right click + Open image in new tab.")
 
 _Picture 21. Duna aero-capture is planned._
 
 When SMM was ready. Mission have made Duna burn from high Kerbin orbit and later correction burn to put it in aero-break trajectory. 
 
-![](https://i.imgur.com/lTZglZk.png)
+![](https://i.imgur.com/lTZglZk.png "For a bigger resolution - Right click + Open image in new tab.")
 
 _Picture 22. Vita Vibius arrived at Duna._
 
-![](https://i.imgur.com/6gXNUQ6.png)
+![](https://i.imgur.com/6gXNUQ6.png "For a bigger resolution - Right click + Open image in new tab.")
 
 _Picture 23. Vita Vibius during aero-break._
 
-![](https://i.imgur.com/iqV5uHw.png)
+![](https://i.imgur.com/iqV5uHw.png "For a bigger resolution - Right click + Open image in new tab.")
 
 _Picture 24. Orbit after breaking._
 
 After successful breaking SMM made several burns to change inclination and rendezvous with Maris Station.
 
-![](https://i.imgur.com/MjLGiUE.png) 
+![](https://i.imgur.com/MjLGiUE.png "For a bigger resolution - Right click + Open image in new tab.") 
 
 _Picture 25. Maris Station docking._
 
-This time around mission had only small module to expand station. Overall Observation Expansion Module is a small addition aimed to enhance station accommodations and Duna observation potential with panoramic cupola. 
+This time around mission had only small module to expand station. Observation Expansion Module is a small addition aimed to enhance station accommodations and Duna observation potential with panoramic cupola. 
 
-![](https://i.imgur.com/GM95Cs0.png "Right click + open image in new tab for a bigger resolution.")
+![](https://i.imgur.com/GM95Cs0.png "For a bigger resolution - Right click + Open image in new tab.")
 
-_Picture 26. OEM in cargo bay._
+_Picture 26. OEM in cargo bay of SMM._
+
+![](https://i.imgur.com/F0mSg0y.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 27. OEM - Observation Expansion Module. Consist of: Probe core with reaction wheels, antenna, battery pack, solar panels, cupola and hitchhiker crew container_
+
+![](https://i.imgur.com/3wMab3V.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 28. Separation of Maris Station Core module._
+
+![](https://i.imgur.com/YgjKqrY.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 29. OEM installed in the middle of Maris Station._
