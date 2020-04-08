@@ -157,7 +157,7 @@ _Picture 26. OEM in cargo bay of SMM._
 
 ![](https://i.imgur.com/F0mSg0y.png "For a bigger resolution - Right click + Open image in new tab.")
 
-_Picture 27. OEM - Observation Expansion Module. Consist of: Probe core with reaction wheels, antenna, battery pack, solar panels, cupola and hitchhiker crew container_
+_Picture 27. OEM - Observation Expansion Module. Consist of: probe core with reaction wheels, antenna, battery pack, solar panels, cupola and hitchhiker crew container._
 
 ![](https://i.imgur.com/3wMab3V.png "For a bigger resolution - Right click + Open image in new tab.")
 
@@ -166,3 +166,33 @@ _Picture 28. Separation of Maris Station Core module._
 ![](https://i.imgur.com/YgjKqrY.png "For a bigger resolution - Right click + Open image in new tab.")
 
 _Picture 29. OEM installed in the middle of Maris Station._
+
+When Maris Station was back online LAME was separated from SMM and reconfigured with NEC on other docking port. LAME was remotely controlled to reach Ike and land on a good mining location for refuel operation.
+
+![](https://i.imgur.com/TpYVkB6.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 30. LAME and NEC separated._
+
+![](https://i.imgur.com/eY6uzQC.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 31. LAME assembled for Ike operations._
+
+![](https://i.imgur.com/M0OyPoI.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 32. Ike burn calculations._
+
+![](https://i.imgur.com/f0CuYGj.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 33. LAME Ike orbit insertion._
+
+![](https://i.imgur.com/CZ0NT3R.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 34. LAME landing under power of NEC. Shrimp maneuver is about to happen._
+
+![](https://i.imgur.com/wUmaHdW.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 35. Shrimp maneuver executed, flipping LAME. Last bit of landing on 6 RV-1 engines_
+
+![](https://i.imgur.com/g5qX8iI.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 36. LAME during Ike refuel._
