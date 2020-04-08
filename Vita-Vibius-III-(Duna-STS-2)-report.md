@@ -219,11 +219,11 @@ After relaxation on Maris Station SMM had started landing procedures. One crew m
 
 ![](https://i.imgur.com/gdPFHXo.png "For a bigger resolution - Right click + Open image in new tab.")
 
-_Picture 40. Vita Vibius is undocked and VTOL engine cluster armed for landing._
+_Picture 40. Vita Vibius VTOL engine cluster is armed for landing._
 
 ![](https://i.imgur.com/Vs14NQa.png "For a bigger resolution - Right click + Open image in new tab.")
 
-_Picture 41. Vita Vibius gliding on Duna thin atmospheric cushion._
+_Picture 41. Vita Vibius gliding on a thin atmospheric cushion of Duna._
 
 ![](https://i.imgur.com/vBrDeAn.png "For a bigger resolution - Right click + Open image in new tab.")
 
@@ -239,13 +239,13 @@ _Picture 44. Successful parachute and landing gear deployment._
 
 ![](https://i.imgur.com/j36Ghh6.png "For a bigger resolution - Right click + Open image in new tab.")
 
-_Picture 45. Engaging 4 Aerospike engines in VTOL cluster to bleed off last 50 m/s of speed._
+_Picture 45. Engaging 4 T-1 engines in VTOL cluster to bleed off last 50 m/s of speed._
 
 ![](https://i.imgur.com/Cqt1qdO.png "For a bigger resolution - Right click + Open image in new tab.")
 
 _Picture 46. First crewed touch down on Duna!_
 
-After all landing checks it was time to release Tacita Roaming Base. Vita Vibius was lowered onto cargo bay doors to release payload. VTOL engines were fired and SMM gracefully hopped to the side away from the base. Tacita Roaming Base docked to Vita Vibius and 3 crew members with all the supplies transferred for the expedition.
+After all landing checks it was time to release Tacita Roaming Base. Vita Vibius was lowered onto cargo bay doors to release payload. VTOL engines were fired and SMM gracefully hopped to the side away from the base. Tacita Roaming Base docked to Vita Vibius and 3 crew members with all the supplies were transferred for the expedition.
 
 ![](https://i.imgur.com/loh9yB2.png "For a bigger resolution - Right click + Open image in new tab.")
 
@@ -265,7 +265,7 @@ _Picture 50. Docking base to SMM._
 
 ![](https://i.imgur.com/DahfDE3.png "For a bigger resolution - Right click + Open image in new tab.")
 
-_Picture 51. Tacita Roaming is base lifted on pistons and is docked to Vita Vibius._
+_Picture 51. Tacita Roaming was base lifted on pistons and is docked to Vita Vibius._
 
 Next step was to perform expedition on Duna. This time it was driving around rather boring flats and gathering information on Duna soils. Pilot stayed at Vita Vibius to keep the engines warm.
 
