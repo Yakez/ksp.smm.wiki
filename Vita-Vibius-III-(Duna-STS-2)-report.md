@@ -287,7 +287,7 @@ _Picture 52. Totally scientific research!_
 
 ![](https://i.imgur.com/twx9TxI.png?1 "For a bigger resolution - Right click + Open image in new tab.")
 
-_Picture 53. Scientific examination of Duna sunset atmosphere composition._
+_Picture 53. Scientific examination of sunset atmospheric composition._
 
 ![](https://i.imgur.com/fZSPVL3.png "For a bigger resolution - Right click + Open image in new tab.")
 
@@ -297,7 +297,7 @@ _Picture 54. Psychological research during "Duna monster that ate kerbalnauts" s
 
 _Picture 55. On the way back to Vita Vibius._
 
-After rather extensive expedition it was time to leave everything unnecessary on Duna and head back to Maris Station. Samples were transferred through the docking port on board, engines fired and Vita Vibius went to the Duna skies.
+After rather extensive expedition it was time to leave everything unnecessary on Duna and head back to Maris Station. Samples were transferred through the docking port on board, engines were fired and Vita Vibius left for the Duna skies.
 
 ![](https://i.imgur.com/3sMF24Z.png "For a bigger resolution - Right click + Open image in new tab.")
 
@@ -309,7 +309,7 @@ _Picture 57. 6 CR-7 and 4 T-1 at work._
 
 ![](https://i.imgur.com/hkASSVj.png?1 "For a bigger resolution - Right click + Open image in new tab.")
 
-_Picture 58. Totally natural ejection of VTOL engine stage from cargo bay._
+_Picture 58. Totally natural ejection of VTOL engine stage from SMM cargo bay._
 
 ![](https://i.imgur.com/qlkdPaL.png "For a bigger resolution - Right click + Open image in new tab.")
 
@@ -375,7 +375,7 @@ _Picture 72. Totally planned rapid disassembly/disposal of LAME during Kerbin ae
 
 ![](https://i.imgur.com/dmvZphx.png "For a bigger resolution - Right click + Open image in new tab.")
 
-_Picture 73. Combating that stuff that Kerbals usually inhale._
+_Picture 73. Combating stuff that Kerbals usually inhale._
 
 ![](https://i.imgur.com/kc8jyyh.png "For a bigger resolution - Right click + Open image in new tab.")
 
@@ -389,7 +389,9 @@ _Picture 75. Rear docking port is examined and approved as "new lightweight vers
 
 _Picture 76. Lightweight version of Vita Vibius over Kerbin North Pole._
 
-After EVA assessment crew was green lighted from KSA to proceed with landing on Kerbin. After performing several less aggressive landing aero-breaks Vita Vibius plummeted into Kerbin atmosphere. Piloting any SMM vessel without nose cone was always a challenge and SMM type 3 is heavier to handle. Stabilization was made rather low over Kerbin sea level. And crippled craft transferred on turtle sub-sonic speeds to land at KSC.
+Crew was green lighted from KSA to proceed with landing on Kerbin after EVA assessment. After performing several less aggressive landing aero-breaks Vita Vibius has plummeted into Kerbin atmosphere.
+
+Piloting any SMM vessel without nose cone was always a challenge and SMM type 3 is heavier to handle. Stabilization was made rather low over Kerbin sea level. And crippled craft transferred on turtle sub-sonic speeds to finally land at KSC.
 
 ![](https://i.imgur.com/wuxwJAi.png "For a bigger resolution - Right click + Open image in new tab.")
 
@@ -409,4 +411,4 @@ _Picture 80. Landing at KSC._
 
 ![](https://i.imgur.com/eI3wKMn.png "For a bigger resolution - Right click + Open image in new tab.")
 
-_Picture 80. Graceful hockey stop of Vita Vibius._
+_Picture 81. Graceful hockey stop of Vita Vibius at KSC runway._
