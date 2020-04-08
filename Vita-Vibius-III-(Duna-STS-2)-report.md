@@ -191,8 +191,54 @@ _Picture 34. LAME landing under power of NEC. Shrimp maneuver is about to happen
 
 ![](https://i.imgur.com/wUmaHdW.png "For a bigger resolution - Right click + Open image in new tab.")
 
-_Picture 35. Shrimp maneuver executed, flipping LAME. Last bit of landing on 6 RV-1 engines_
+_Picture 35. Shrimp maneuver is executed, flipping LAME 180 degrees. Last bit of landing is made on 6 RV-1 engines._
 
 ![](https://i.imgur.com/g5qX8iI.png "For a bigger resolution - Right click + Open image in new tab.")
 
 _Picture 36. LAME during Ike refuel._
+
+Once again LAME felt short of its designed goals. Due to nature of Ike orbit and day/night cycle it was rather slow in its refuel cycle. Further improvements need to be made for LAME. Including addition of fuel cells for night operations.
+
+During lift off from Ike LAME also have encountered difficulties in acceleration, so ore container cargo was jettisoned to improve TWR before performing shrimp maneuver.
+
+![](https://i.imgur.com/g2CQ1PJ.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 37. LAME is struggling to lift off from Ike with full tanks. Extra ore jettisoned._
+
+![](https://i.imgur.com/fLBVL43.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 38. LAME have performed shrimp maneuver and now clear to reach orbit._
+
+![](https://i.imgur.com/iupNfJY.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 39. LAME reaching stable Ike orbit._
+
+After relaxation on Maris Station SMM have started landing procedures. One crew member stayed at Maris Station for orbital coordination and communications.
+
+![](https://i.imgur.com/gdPFHXo.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 40. Vita Vibius is undocked and VTOL engine cluster armed for landing._
+
+![](https://i.imgur.com/Vs14NQa.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 41. Vita Vibius gliding on Duna thin atmospheric cushion._
+
+![](https://i.imgur.com/vBrDeAn.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 42. Drogue parachutes is released at 10 km._
+
+![](https://i.imgur.com/AgXyRGx.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 43. 8 main parachutes is released._
+
+![](https://i.imgur.com/lV78Nz7.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 44. Successful parachute deployment._
+
+![](https://i.imgur.com/j36Ghh6.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 45. Engaging 4 Aerospike engines in VTOL cluster to bleed off last 50 m/s of speed._
+
+![](https://i.imgur.com/Cqt1qdO.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 46. First crewed touch down on Duna!_
