@@ -151,4 +151,4 @@ _Picture 25. Maris Station docking._
 
 This time around mission had only small module to expand station. Overall Observation Expansion Module is a small addition aimed to enhance station accommodations and Duna observation potential with panoramic cupola. 
 
-[![Image](yourImage.jpg)](https://i.imgur.com/GM95Cs0.png "Description")
+[!](https://i.imgur.com/GM95Cs0.png "Description")
