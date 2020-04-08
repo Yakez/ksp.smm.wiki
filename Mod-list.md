@@ -1,4 +1,4 @@
-Sorted mod list used for my KSP gameplay experience.
+Sorted mod list used for my KSP gameplay experience. Some utility to make this stuff operable is missing. Use Ckan to install all the stuff without pain.
 
 **Gameplay altering:**
 
