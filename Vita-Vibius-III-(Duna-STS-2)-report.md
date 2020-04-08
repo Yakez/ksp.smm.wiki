@@ -45,7 +45,7 @@ _Picture 3. Separation of main boosters. One big booster configuration is abando
 
 _Picture 4. LAME and SMM configured. NEC type 2 was installed as initial part of planned support package with 2 additional NEC type 2._
 
-However, problems started right after the start. Vita Vibius reached LKO as planned, but the ground team flagged support package for engine adapter as inadequate and useless. It was originally planned to use 3 NEC type 2 as means of propulsion. Also KSA miscalculated Minmus burn delta V, witch put complexity of refuel operation further making it potentially double landing. While mission was on the verge of returning back home KSA came up with an idea.
+However, problems started right after the start. Vita Vibius reached LKO as planned, but the ground team flagged support package for engine adapter as inadequate and useless. It was originally planned to use 3 NEC type 2 as means of propulsion. Also KSA miscalculated Minmus burn delta V, witch put complexity of refuel operation further making it potentially double landing. But KSA has came up with an idea to proceed with mission.
 
 ![](https://i.imgur.com/3ljHuT5.png)
 
@@ -121,3 +121,34 @@ _Picture 18. One radiator is sacrificed to space deities._
 
 _Picture 19. Using EVA struts to enhance joint._
  
+![](https://i.imgur.com/LBglTRw.png)
+
+_Picture 20. Duna Burn._
+
+![](https://i.imgur.com/oeDWNBT.png)
+
+_Picture 21. Duna aero-capture is planned._
+
+When SMM was ready. Mission have made Duna burn from high Kerbin orbit and later correction burn to put it in aero-break trajectory. 
+
+![](https://i.imgur.com/lTZglZk.png)
+
+_Picture 22. Vita Vibius arrived at Duna._
+
+![](https://i.imgur.com/6gXNUQ6.png)
+
+_Picture 23. Vita Vibius during aero-break._
+
+![](https://i.imgur.com/iqV5uHw.png)
+
+_Picture 24. Orbit after breaking._
+
+After successful breaking SMM made several burns to change inclination and rendezvous with Maris Station.
+
+![](https://i.imgur.com/MjLGiUE.png) 
+
+_Picture 25. Maris Station docking._
+
+This time around mission had only small module to expand station. Overall Observation Expansion Module is a small addition aimed to enhance station accommodations and Duna observation potential with panoramic cupola. 
+
+[![Image](yourImage.jpg)](https://i.imgur.com/GM95Cs0.png "Description")
