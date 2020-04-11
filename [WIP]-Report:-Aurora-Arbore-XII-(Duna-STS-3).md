@@ -24,9 +24,11 @@
 
 - Transfer Lander and Station to polar inclination;
 
-- Land on one of Duna poles;
+- Explore both polar caps of Duna with Turrim Lander;
 
 - Return to Station and transfer back to equator;
+
+- Run analysis of data at Maris Station lab;
 
 - Transfer to Eve, perform reconnaissance and establish communication network for further missions;
 
@@ -40,6 +42,18 @@ Launch from Kerbin and transfer to Duna went rather ordinary. Using data from pr
 
 After rendezvous with Maris Station LAME was sent to Ike for remote refuel operation, while crew of Aurora Arbore started EVA work on Maris Station reinforcement.
 
-In several Duna orbits crew installed numerous reinforcements and used EVA struts to connect everything into rigid structure.
+In several Duna orbits crew installed numerous reinforcements and used EVA struts to connect everything into the rigid superstructure.
 
-When work on Maris Station was done Aurora Arbore deployed Turrim Lander from the cargo bay. It was docked to Primary docking port of Maris Station and later secured to the new Maris Station superstructure.
+When work on Maris Station was done Aurora Arbore deployed Turrim Lander from the cargo bay. It was docked to primary docking port of Maris Station and later secured to the new superstructure.
+
+Aurora Arbore was undocked with lone crew member and Maris Station, Turrim lander and crew of 4 started Duna expedition.
+
+First step was to transfer station into polar inclination over 60 degrees. Maris Station while had own engines, they totally lacked a punch to do one burn, so transfer was divided into small 5 degree chunk burns every orbit.
+
+When Maris Station was over the poles Turrim lander and expedition of 4 landed on Duna north polar cap. Landing was perfect, but as soil analysis shown that region lacked proper ore deposits. After performing expedition experiments, taking samples and planting flag expedition ascended in Tirrim Lander to Low Duna Orbit.
+
+From Low Duna Orbit it was decided to go for the South Polar Cap where were confirmed ore deposits. Lander successfully landed at so called South Basin and started refuel operation. While ore deposits were good Turrim lander in typical fashion lacked in cooling department. As the result refuel operation took almost 20! days.
+
+After rather prolonged Duna stay expedition was able to return to Maris Station and started to change inclination of the Station back to the equator.
+
+Meanwhile at the equator refueled LAME catch up to Aurora Arbore. SMM has intercepted Maris Station when it was at equator orbit. Reunited crew now had a lot of valuable data and experiments to do at Maris Station Lab.
