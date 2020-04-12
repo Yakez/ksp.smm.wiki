@@ -376,6 +376,6 @@ _Picture 65. AA12 going trans-sonic._
 
 _Picture 65. Slowest touch down in operational history of SMM!_
 
-![](https://i.imgur.com/jV6OaDt.png" For a bigger resolution - Right click + Open image in new tab.")
+![](https://i.imgur.com/jV6OaDt.png "For a bigger resolution - Right click + Open image in new tab.")
 
 _Picture 65. "Voidship Kerbling"_
