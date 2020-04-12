@@ -242,7 +242,7 @@ _Picture 44. Killing velocity with nuclear engines first._
 
 _Picture 45. "Shrimp flip" to oxidizer engines to land._
 
-![](https://i.imgur.com/PA7KbjT.png" For a bigger resolution - Right click + Open image in new tab.")
+![](https://i.imgur.com/PA7KbjT.png "For a bigger resolution - Right click + Open image in new tab.")
 
 _Picture 46. LAME refuel operations._
 
