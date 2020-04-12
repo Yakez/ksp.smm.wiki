@@ -190,4 +190,77 @@ _Picture 33. Refueling with 14% ore concentration._
 
 After rather prolonged Duna stay expedition was able to return to Maris Station and started to change inclination of the Station back to the equator.
 
+![](https://i.imgur.com/iOihhMu.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 34. Leaving Duna South Polar Cup._
+
+![](https://i.imgur.com/5wSdUY5.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 35. Turrim Lander in action._
+
+![](https://i.imgur.com/sO7dlJH.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 36. Orbital maneuvers._
+
+![](https://i.imgur.com/PQZwfb3.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 37. Turrim Lander in Duna Orbit._
+
+![](https://i.imgur.com/HXtuEB0.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 38. Docking to Maris Station._
+
+![](https://i.imgur.com/GZtdxgy.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 39. One of 12 burns to equator._
+
+![](https://i.imgur.com/tT8AjUP.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 40. Maris Station and Turrim Lander returning back to equator._
+
 Meanwhile at the equator refueled LAME catch up to Aurora Arbore. SMM has intercepted Maris Station when it was at equator orbit. Reunited crew now had a lot of valuable data and experiments to do at Maris Station Lab.
+
+![](https://i.imgur.com/Pr5E7Hm.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 41. LAME leaving for Ike._
+
+![](https://i.imgur.com/Y6CVLSt.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 42. LAME inserting into Ike orbit._
+
+![](https://i.imgur.com/2ve2CYJ.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 43. Landing spot on Ike._
+
+![](https://i.imgur.com/k4TBSyS.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 44. Killing velocity with nuclear engines first._
+
+![](https://i.imgur.com/NnkVZ7x.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 45. "Shrimp flip" to oxidizer engines to land._
+
+![](https://i.imgur.com/PA7KbjT.png"For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 46. LAME refuel operations._
+
+![](https://i.imgur.com/bwr6uw0.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 47. LAME leaving Ike._
+
+![](https://i.imgur.com/rTK0SiN.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 48. LAME return trajectory with some aero-breaking._
+
+![](https://i.imgur.com/cEXd01b.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 49. LAME return burn._
+
+![](https://i.imgur.com/bljfZRs.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 50. LAME docking to Aurora Arbore._
+
+![](https://i.imgur.com/BW5DwHM.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 51. SMM configured for further travels._
+
