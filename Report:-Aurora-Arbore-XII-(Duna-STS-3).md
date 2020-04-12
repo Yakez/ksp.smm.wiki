@@ -276,7 +276,7 @@ _Picture 52. Aurora Arbore leaving Maris Station for Eve._
 
 _Picture 53. Calculating Eve burn._
 
-![](https://i.imgur.com/CLQie8B.png"For a bigger resolution - Right click + Open image in new tab.")
+![](https://i.imgur.com/CLQie8B.png "For a bigger resolution - Right click + Open image in new tab.")
 
 _Picture 54. Eve burn._
 
