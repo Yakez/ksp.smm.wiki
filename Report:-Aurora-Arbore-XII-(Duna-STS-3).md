@@ -1,5 +1,7 @@
 Challenge is called _"DUNA STS-3: Can You Von Braun me?"_ Aside Eve flyby, I went for vintage shuttle design on top of a big rocket, as well as landed on poles of Duna. Just like it was proposed by Von Braun for the first Mars landing site (guaranteed flat surface). Also he expected to study Mars desert wildlife and canals... yeah, 1950s stuff.
 
+[Full imgur album (137 items) OUT OF ORDER.](https://imgur.com/a/WsxZnFr)
+
 **Mission:** Aurora Arbore XII.
 
 **Crew:** 5.
