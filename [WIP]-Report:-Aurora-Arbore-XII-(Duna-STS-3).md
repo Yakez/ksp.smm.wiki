@@ -36,13 +36,13 @@ Challenge is called _"DUNA STS-3: Can You Von Braun me?"_ Aside Eve flyby, I wen
 
 - Return to Kerbin.
 
-One of the most reliable and decorated SMM - Aurora Arbore was chosen for this mission. It first have received refit to type 1b. Old detachable nosecone with integrated senior docking port and double RCS forward system was replaced by permanent utility cargo bay.
+One of the most reliable and decorated SMM - Aurora Arbore was chosen for this mission. It first have received refit to type 1b. Old detachable nosecone with forward RCS systems was replaced by permanent utility cargo bay.
 
 ![](https://i.imgur.com/9aINlKR.png "For a bigger resolution - Right click + Open image in new tab.")
 
 _Picture 1. Experimental Launch System lift off._
 
-Another system that AA12 tested was new interplanetary launch system that can lift both fully fueled LAME and SMM in one go. Big step forward for this system was reduction in LKO preparation and configuration for any mission.
+Another system that AA12 tested was new interplanetary launch system that can lift both fully fueled LAME and SMM in one go. Big step forward for this system is reduction in LKO preparation time and configuration for any mission.
 
 ![](https://i.imgur.com/5GX4KAw.png "For a bigger resolution - Right click + Open image in new tab.")
 
@@ -76,9 +76,9 @@ _Picture 8. 26km deep aero-break at Duna._
 
 After rendezvous with Maris Station LAME was sent to Ike for remote refuel operation, while crew of Aurora Arbore started EVA work on Maris Station reinforcement.
 
-In several Duna orbits crew installed numerous reinforcements and used EVA struts to connect everything into the rigid superstructure.
+In several Duna orbits crew installed numerous reinforcements and used EVA struts to connect everything into one rigid superstructure.
 
-When work on Maris Station was done Aurora Arbore deployed Turrim Lander from the cargo bay. It was docked to primary docking port of Maris Station and later secured to the new superstructure.
+When work on Maris Station was done Aurora Arbore deployed Turrim Lander from the cargo bay. It was docked to primary docking port of Maris Station and later secured to the new superstructure with EVA struts.
 
 ![](https://i.imgur.com/iE4z5Xd.png "For a bigger resolution - Right click + Open image in new tab.")
 
@@ -108,9 +108,9 @@ _Picture 14. More struts._
 
 _Picture 15. Releasing Turrim Lander._
 
-Aurora Arbore was undocked with lone crew member and Maris Station, Turrim lander and crew of 4 started Duna expedition.
+Aurora Arbore was undocked with lone crew member and Maris Station, Turrim lander and crew of 4 have started Duna expedition.
 
-First step was to transfer station into polar inclination over 60 degrees. Maris Station while had own engines, they totally lacked a punch to do one burn, so transfer was divided into small 5 degree chunk burns every orbit.
+First step was to transfer station into polar inclination over 60 degrees. Maris Station while has its own engines, totally lacks a punch to do one burn inclination change, so transfer was divided into dozen of small 5 degree chunk burns every orbit.
 
 ![](https://i.imgur.com/rbe7XiF.png "For a bigger resolution - Right click + Open image in new tab.")
 
@@ -128,9 +128,9 @@ _Picture 18. Another burn._
 
 _Picture 19. Another burn._
 
-When Maris Station was over the poles Turrim lander and expedition of 4 landed on Duna north polar cap. Landing was perfect, but as soil analysis shown that region lacked proper ore deposits. After performing expedition experiments, taking samples and planting flag expedition ascended in Tirrim Lander to Low Duna Orbit.
+When Maris Station was over the poles Turrim lander and expedition of 4 kerbalnauts landed on Duna north polar cap. Landing was perfect, but as soil analysis shown that region lacks proper ore deposits. After performing expedition experiments, taking ice samples and planting flag expedition ascended in Tirrim Lander to Low Duna Orbit.
 
-From Low Duna Orbit it was decided to go for the South Polar Cap where were confirmed ore deposits. Lander successfully landed at so called South Basin and started refuel operation. While ore deposits were good Turrim lander in typical fashion lacked in cooling department. As the result refuel operation took almost 20! days.
+From Low Duna Orbit it was decided to go for the South Polar Cap with confirmed ore deposits. Lander successfully landed at so called South Basin and has started refuel operation. While ore deposits were good Turrim lander in typical engineering fashion lacked in the cooling department. As the result refuel operations took almost 20! days.
 
 ![](https://i.imgur.com/TNjnRpd.png "For a bigger resolution - Right click + Open image in new tab.")
 
@@ -174,7 +174,7 @@ _Picture 29. Repacking parachutes in 0 Gee..._
 
 ![](https://i.imgur.com/SBCbzrM.png "For a bigger resolution - Right click + Open image in new tab.")
 
-_Picture 30. Southern Polar Cup landing trajectory._
+_Picture 30. Southern Polar Cap landing trajectory._
 
 ![](https://i.imgur.com/U1G9AO3.png "For a bigger resolution - Right click + Open image in new tab.")
 
@@ -192,7 +192,7 @@ After rather prolonged Duna stay expedition was able to return to Maris Station 
 
 ![](https://i.imgur.com/iOihhMu.png "For a bigger resolution - Right click + Open image in new tab.")
 
-_Picture 34. Leaving Duna South Polar Cup._
+_Picture 34. Leaving Duna South Polar Cap._
 
 ![](https://i.imgur.com/5wSdUY5.png "For a bigger resolution - Right click + Open image in new tab.")
 
@@ -218,7 +218,7 @@ _Picture 39. One of 12 burns to equator._
 
 _Picture 40. Maris Station and Turrim Lander returning back to equator._
 
-Meanwhile at the equator refueled LAME catch up to Aurora Arbore. SMM has intercepted Maris Station when it was at equator orbit. Reunited crew now had a lot of valuable data and experiments to do at Maris Station Lab.
+Meanwhile at the equator refueled LAME has catch up to Aurora Arbore. Then SMM intercepted Maris Station when it was at equator orbit. Reunited crew now had a lot of valuable data and experiments to do at Maris Station Lab.
 
 ![](https://i.imgur.com/Pr5E7Hm.png "For a bigger resolution - Right click + Open image in new tab.")
 
@@ -264,7 +264,7 @@ _Picture 50. LAME docking to Aurora Arbore._
 
 _Picture 51. SMM configured for further travels._
 
-Maris station was yet another time hibernated for future expeditions, that would most likely benefit from fully functional and reusable Turrim lander. Aurora Arbore left Maris Station to perform second act of the mission - reconnaissance of Eve.
+Maris station was yet another time hibernated for the future expeditions. Future missions would benefit from fully functional and reusable Turrim lander. Aurora Arbore left Maris Station to perform second act of the mission - reconnaissance of Eve.
 
 ![](https://i.imgur.com/GQIPCaC.png "For a bigger resolution - Right click + Open image in new tab.")
 
@@ -286,7 +286,7 @@ _Picture 55. Aurora Arbore arrived at Eve._
 
 _Picture 56. Aurora Arbore correcting to 0 degree inclination after achieving highly elliptical orbit around Eve._
 
-At Eve Aurora Arbore has deployed two communication satellites so further manned and unmanned missions can benefit greatly from good KerbNet access. Eliptic orbit was quite beneficial for the visual observation. AA12 made total of 3 orbits around Eve witch in itself was more than a month and then made escape to Kerbin.
+At Eve Aurora Arbore has deployed two communication satellites so further manned and unmanned missions can benefit greatly from good KerbNet access. Elliptic orbit was quite beneficial for the visual observation. AA12 made total of 3 orbits around Eve witch in itself was more than a month and then made escape back to Kerbin.
 
 ![](https://i.imgur.com/VpIaXLm.png "For a bigger resolution - Right click + Open image in new tab.")
 
@@ -328,7 +328,7 @@ _Picture 64. Kerbin return burn._
 
 _Picture 65. Leaving Eve._
 
-And at Kerbin Aurora Arbore once again has tried to make aero-break with LAME. And yet again it has resulted in partial rapid disassembly of LAME. LAME definitely needs more work to become truly reusable module.
+And at Kerbin Aurora Arbore once again has tried to make aero-break with LAME. And yet again it have resulted in partial rapid disassembly of LAME. LAME definitely needs more work to become truly reusable module.
 
 After first Kerbin aero-break SMM has slingshotted to Mun and made 2 more breaking orbits before successfully performing landing at KSC.
 
@@ -374,8 +374,8 @@ _Picture 65. AA12 going trans-sonic._
 
 ![](https://i.imgur.com/JGU39gf.png "For a bigger resolution - Right click + Open image in new tab.")
 
-_Picture 65. Slowest touch down in SMM operational history!_
+_Picture 65. Slowest touch down in operational history of SMM!_
 
-![](https://i.imgur.com/jV6OaDt.png"For a bigger resolution - Right click + Open image in new tab.")
+![](https://i.imgur.com/jV6OaDt.png" For a bigger resolution - Right click + Open image in new tab.")
 
 _Picture 65. "Voidship Kerbling"_
