@@ -104,13 +104,89 @@ _Picture 13. First EVA strut._
 
 _Picture 14. More struts._
 
+![](https://i.imgur.com/z07d4L7.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 15. Releasing Turrim Lander._
+
 Aurora Arbore was undocked with lone crew member and Maris Station, Turrim lander and crew of 4 started Duna expedition.
 
 First step was to transfer station into polar inclination over 60 degrees. Maris Station while had own engines, they totally lacked a punch to do one burn, so transfer was divided into small 5 degree chunk burns every orbit.
 
+![](https://i.imgur.com/rbe7XiF.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 16. Expedition leave Duna equator and Aurora Arbore._
+
+![](https://i.imgur.com/pwFdv4D.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 17. First of 12 burns._
+
+![](https://i.imgur.com/eOFwy3O.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 18. Another burn._
+
+![](https://i.imgur.com/eOFwy3O.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 19. Another burn._
+
 When Maris Station was over the poles Turrim lander and expedition of 4 landed on Duna north polar cap. Landing was perfect, but as soil analysis shown that region lacked proper ore deposits. After performing expedition experiments, taking samples and planting flag expedition ascended in Tirrim Lander to Low Duna Orbit.
 
 From Low Duna Orbit it was decided to go for the South Polar Cap where were confirmed ore deposits. Lander successfully landed at so called South Basin and started refuel operation. While ore deposits were good Turrim lander in typical fashion lacked in cooling department. As the result refuel operation took almost 20! days.
+
+![](https://i.imgur.com/TNjnRpd.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 20. Turrim Lander on its way._
+
+![](https://i.imgur.com/c7BVwE4.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 21. North polar cup trajectory._
+
+![](https://i.imgur.com/whsSBmS.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 22. Parachutes are deployed._
+
+![](https://i.imgur.com/besXfNK.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 23. Morning after landing._
+
+![](https://i.imgur.com/p5rf5WM.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 24. Mandatory group photo._
+
+![](https://i.imgur.com/U97ue6w.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 25. Realizing that north ore deposits are  bad._
+
+![](https://i.imgur.com/lfQhZ8K.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 26. A bit of reconnaissance before leaving._
+
+![](https://i.imgur.com/5b0QS6I.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 27. Ascend._
+
+![](https://i.imgur.com/HVQg9vD.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 28. Orbital insertion burn._
+
+![](https://i.imgur.com/UoNvEI0.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 29. Repacking parachutes in 0 Gee..._
+
+![](https://i.imgur.com/SBCbzrM.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 30. Southern Polar Cup landing trajectory._
+
+![](https://i.imgur.com/U1G9AO3.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 31. Entering the atmosphere._
+
+![](https://i.imgur.com/UNVyJh7.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 32. Landing._
+
+![](https://i.imgur.com/dbf6yaH.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 33. Refueling with 14% ore concentration._
 
 After rather prolonged Duna stay expedition was able to return to Maris Station and started to change inclination of the Station back to the equator.
 
