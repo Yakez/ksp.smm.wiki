@@ -38,15 +38,71 @@ Challenge is called _"DUNA STS-3: Can You Von Braun me?"_ Aside Eve flyby, I wen
 
 One of the most reliable and decorated SMM - Aurora Arbore was chosen for this mission. It first have received refit to type 1b. Old detachable nosecone with integrated senior docking port and double RCS forward system was replaced by permanent utility cargo bay.
 
+![](https://i.imgur.com/9aINlKR.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 1. Experimental Launch System lift off._
+
 Another system that AA12 tested was new interplanetary launch system that can lift both fully fueled LAME and SMM in one go. Big step forward for this system was reduction in LKO preparation and configuration for any mission.
 
+![](https://i.imgur.com/5GX4KAw.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 2. Experimental Launch System in action._
+
 Launch from Kerbin and transfer to Duna went rather ordinary. Using data from previous mission AA12 was able to dive deeper into atmosphere for Duna aero-break and yet reduce stresses applied to the craft.
+
+![](https://i.imgur.com/vkZGxgz.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 3. SMM + LAME separation from Launch System._
+
+![](https://i.imgur.com/kZLf9yP.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 4. Kerbin orbital burn._
+
+![](https://i.imgur.com/0enhnnK.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 5. Duna Burn._
+
+![](https://i.imgur.com/4uRYrus.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 6. Planned Duna trajectory._
+
+![](https://i.imgur.com/KbEC0TZ.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 7. Duna._
+
+![](https://i.imgur.com/lXDSuEx.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 8. 26km deep aero-break at Duna._
 
 After rendezvous with Maris Station LAME was sent to Ike for remote refuel operation, while crew of Aurora Arbore started EVA work on Maris Station reinforcement.
 
 In several Duna orbits crew installed numerous reinforcements and used EVA struts to connect everything into the rigid superstructure.
 
 When work on Maris Station was done Aurora Arbore deployed Turrim Lander from the cargo bay. It was docked to primary docking port of Maris Station and later secured to the new superstructure.
+
+![](https://i.imgur.com/iE4z5Xd.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 9. Maris Station._
+
+![](https://i.imgur.com/vU7DzTq.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 10. Assessing EVA work._
+
+![](https://i.imgur.com/o2CDqui.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 11. Support beam installation._
+
+![](https://i.imgur.com/UXI8xdz.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 12. More beams._
+
+![](https://i.imgur.com/KDBbpYm.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 13. First EVA strut._
+
+![](https://i.imgur.com/kN4JGAT.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 14. More struts._
 
 Aurora Arbore was undocked with lone crew member and Maris Station, Turrim lander and crew of 4 started Duna expedition.
 
