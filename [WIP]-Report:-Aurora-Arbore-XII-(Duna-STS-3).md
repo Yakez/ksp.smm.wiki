@@ -240,7 +240,7 @@ _Picture 44. Killing velocity with nuclear engines first._
 
 _Picture 45. "Shrimp flip" to oxidizer engines to land._
 
-![](https://i.imgur.com/PA7KbjT.png"For a bigger resolution - Right click + Open image in new tab.")
+![](https://i.imgur.com/PA7KbjT.png" For a bigger resolution - Right click + Open image in new tab.")
 
 _Picture 46. LAME refuel operations._
 
@@ -264,3 +264,118 @@ _Picture 50. LAME docking to Aurora Arbore._
 
 _Picture 51. SMM configured for further travels._
 
+Maris station was yet another time hibernated for future expeditions, that would most likely benefit from fully functional and reusable Turrim lander. Aurora Arbore left Maris Station to perform second act of the mission - reconnaissance of Eve.
+
+![](https://i.imgur.com/GQIPCaC.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 52. Aurora Arbore leaving Maris Station for Eve._
+
+![](https://i.imgur.com/GeHDtnO.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 53. Calculating Eve burn._
+
+![](https://i.imgur.com/CLQie8B.png"For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 54. Eve burn._
+
+![](https://i.imgur.com/BoUuhEN.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 55. Aurora Arbore arrived at Eve._
+
+![](https://i.imgur.com/RkISgkc.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 56. Aurora Arbore correcting to 0 degree inclination after achieving highly elliptical orbit around Eve._
+
+At Eve Aurora Arbore has deployed two communication satellites so further manned and unmanned missions can benefit greatly from good KerbNet access. Eliptic orbit was quite beneficial for the visual observation. AA12 made total of 3 orbits around Eve witch in itself was more than a month and then made escape to Kerbin.
+
+![](https://i.imgur.com/VpIaXLm.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 57. Aurora Arbore and Eve._
+
+![](https://i.imgur.com/vyzyqxb.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 58. First satellite released._
+
+![](https://i.imgur.com/jiJRATX.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 59. Orbital adjustments._
+
+![](https://i.imgur.com/WO7Fm8u.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 60. Compact communication satellite._
+
+![](https://i.imgur.com/lSpBxIM.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 61. Satellite inserted into polar orbit._
+
+![](https://i.imgur.com/1wMq6uH.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 61. Second satellite going for the equator orbit._
+
+![](https://i.imgur.com/n9ZiPM6.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 62. 144 km circular orbit achieved._
+
+![](https://i.imgur.com/01vVdro.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 63. Calculating Kerbin return burn._
+
+![](https://i.imgur.com/vw2YGUR.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 64. Kerbin return burn._
+
+![](https://i.imgur.com/VGjtgro.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 65. Leaving Eve._
+
+And at Kerbin Aurora Arbore once again has tried to make aero-break with LAME. And yet again it has resulted in partial rapid disassembly of LAME. LAME definitely needs more work to become truly reusable module.
+
+After first Kerbin aero-break SMM has slingshotted to Mun and made 2 more breaking orbits before successfully performing landing at KSC.
+
+![](https://i.imgur.com/rAtyaLX.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 66. Providing some free illumination for Kerbals beneath._
+
+![](https://i.imgur.com/iiVNdN1.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 67. LAME engines disassembled._
+
+![](https://i.imgur.com/mvZqfb9.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 68. Trajectory after first round of breaking._
+
+![](https://i.imgur.com/ePDcISX.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 69. LAME ditched._
+
+![](https://i.imgur.com/4ytpW5m.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 70. Mun flyby._
+
+![](https://i.imgur.com/eAS6ozz.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 71. Aurora Arbore penetrating Kerbin breathable layer for real._
+
+![](https://i.imgur.com/tQ8kllz.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 72. Final decent._
+
+![](https://i.imgur.com/uSspHdz.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 73. Rather clean trajectory for powered Starplane._
+
+![](https://i.imgur.com/WBDcNiO.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 74. KSC high speed turn._
+
+![](https://i.imgur.com/oj6d7Tz.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 65. AA12 going trans-sonic._
+
+![](https://i.imgur.com/JGU39gf.png "For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 65. Slowest touch down in SMM operational history!_
+
+![](https://i.imgur.com/jV6OaDt.png"For a bigger resolution - Right click + Open image in new tab.")
+
+_Picture 65. "Voidship Kerbling"_
