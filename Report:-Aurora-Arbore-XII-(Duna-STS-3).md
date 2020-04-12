@@ -126,7 +126,7 @@ _Picture 17. First of 12 burns._
 
 _Picture 18. Another burn._
 
-![](https://i.imgur.com/eOFwy3O.png "For a bigger resolution - Right click + Open image in new tab.")
+![](https://i.imgur.com/8UOxlyb.png "For a bigger resolution - Right click + Open image in new tab.")
 
 _Picture 19. Another burn._
 
